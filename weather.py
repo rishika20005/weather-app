@@ -1,6 +1,6 @@
 import requests
 
-api_key = "e5cd267359d9719933d4f853f57c95a6"
+api_key = "YOUR_REAL_API_KEY"
 city = input("Enter city name: ").strip()
 city = f"{city},IN"
 
@@ -22,3 +22,4 @@ else:
     print("API Error:")
     print(response.status_code)
     print(response.text)
+
